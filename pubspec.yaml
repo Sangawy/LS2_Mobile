@@ -1,0 +1,58 @@
+name: ls2_mobile
+description: A logistics shipment tracking app for LS2 customers.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.1
+  dio: ^5.4.0
+  shared_preferences: ^2.2.2
+  google_fonts: ^6.1.0
+  shimmer: ^3.0.0
+  intl: ^0.20.2
+  font_awesome_flutter: ^10.7.0
+  url_launcher: ^6.3.0
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  qr_flutter: ^4.1.0
+  barcode_widget: ^2.0.4
+  mobile_scanner: ^7.1.4
+  curved_labeled_navigation_bar: ^2.0.6
+  lottie: ^3.1.2
+  share_plus: ^7.2.2
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+  path_provider: ^2.1.2
+  country_code_picker: ^3.1.0
+  image_picker: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "Lsexpresslogo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "Lsexpresslogo.png"
+
+flutter:
+  uses-material-design: true
+  # Add fonts or assets if needed later
+  assets:
+    - assets/images/
+    - assets/fonts/NotoSansArabic-Regular.ttf
+    - assets/fonts/NotoSansArabic-Bold.ttf
+    - assets/fonts/Inter-Regular.ttf
+    - assets/fonts/Inter-Bold.ttf
+    - assets/fonts/MaterialIcons-Regular.ttf
+    - gif/

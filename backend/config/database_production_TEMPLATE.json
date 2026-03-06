@@ -1,0 +1,8 @@
+{
+    "host": "localhost",
+    "port": "3306",
+    "dbname": "lsshaho_ls_db",
+    "username": "lsshaho_Sangawy",
+    "password": "PUT_YOUR_REAL_PASSWORD_HERE",
+    "charset": "utf8mb4"
+}

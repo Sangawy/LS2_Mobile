@@ -1,0 +1,30 @@
+```
+{
+    "_comment_ku": "ئەم فایلە نموونەیەکە بۆ ڕێکخستنی داتابەیسی پرۆداکشن. کۆپیی بکە بۆ database_production.json و زانیاریەکان بگۆڕە",
+    "_comment_en": "This is an example file for production database configuration. Copy to database_production.json and update values",
+    "_instructions_ku": "١. لە cPanel بچۆ بۆ MySQL Databases ٢. زانیاری database بدۆزەرەوە ٣. ئەم فایلە کۆپی بکە بۆ database_production.json ٤. زانیاریەکان بگۆڕە",
+    "_instructions_en": "1. Go to cPanel MySQL Databases 2. Get your database info 3. Copy this file to database_production.json 4. Update the values",
+    "_security_warning": "هەرگیز ئەم فایلە بە شێوەی public دانەنێ! / Never expose this file publicly!",
+    
+    "host": "localhost",
+    "_host_note": "زۆربەی جار 'localhost' یان IP ی سێرڤەرەکەت / Usually 'localhost' or your server IP",
+    
+    "port": "3306",
+    "_port_note": "پۆرتی MySQL - default ی ٣٣٠٦ / MySQL port - default is 3306",
+    
+    "dbname": "your_database_name",
+    "_dbname_note": "ناوی database لە cPanel / Database name from cPanel. Often: username_dbname",
+    "_dbname_example": "لە cPanel: lsshaho_ls_db",
+    
+    "username": "your_database_username",
+    "_username_note": "ناوی بەکارهێنەری database لە cPanel / Database username from cPanel",
+    "_username_example": "لە cPanel: lsshaho_Sangawy",
+    
+    "password": "your_secure_password_here",
+    "_password_note": "وشەی نهێنی database - بە وردی کۆپی بکە! / Database password - copy exactly!",
+    "_password_warning": "دڵنیابە هیچ space یا کاراکتەری زیادە نییە / Make sure no extra spaces or characters",
+    
+    "charset": "utf8mb4",
+    "_charset_note": "پێشنیار دەکرێت utf8mb4 بۆ پشتیوانی هەموو زمانەکان / Recommended utf8mb4 for all languages"
+}
+```

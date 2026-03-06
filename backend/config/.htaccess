@@ -1,0 +1,27 @@
+# Protect JSON Configuration Files
+# پاراستنی فایلەکانی JSON Config
+
+<FilesMatch "\.(json)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Prevent directory listing
+# ڕێگری لە پیشاندانی لیستی فایلەکان
+Options -Indexes
+
+# Allow only specific files
+<FilesMatch "^(database\.php|cors\.php)$">
+    <IfModule mod_authz_core.c>
+        Require all granted
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Allow from all
+    </IfModule>
+</FilesMatch>

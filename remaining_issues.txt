@@ -1,0 +1,57 @@
+   info • Don't use 'BuildContext's across async gaps • lib/customer/views/notifications_view.dart:33:7 • use_build_context_synchronously
+warning • Unused import: '../../system/utils/constants.dart' • lib/customer/views/shipment_details_view.dart:9:8 • unused_import
+   info • Use 'const' with the constructor to improve performance • lib/customer/views/shipment_details_view.dart:81:14 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/customer/views/shipment_details_view.dart:125:14 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/customer/views/shipment_details_view.dart:135:14 • prefer_const_constructors
+   info • The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/staff/views/edit_boxes_view.dart:2:8 • unnecessary_import
+warning • Unused import: 'dart:convert' • lib/staff/views/edit_boxes_view.dart:3:8 • unused_import
+warning • Unused import: '../../system/utils/constants.dart' • lib/staff/views/edit_boxes_view.dart:7:8 • unused_import
+warning • The declaration '_sumTotalWeight' isn't referenced • lib/staff/views/edit_boxes_view.dart:50:10 • unused_element
+warning • The declaration '_sumTotalCBM' isn't referenced • lib/staff/views/edit_boxes_view.dart:57:10 • unused_element
+   info • Statements in an if should be enclosed in a block • lib/staff/views/edit_boxes_view.dart:124:7 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/edit_shipment_view.dart:523:31 • use_build_context_synchronously
+warning • Unused import: 'package:provider/provider.dart' • lib/staff/views/manage_manifests_view.dart:2:8 • unused_import
+warning • Unused import: '../../system/providers/auth_provider.dart' • lib/staff/views/manage_manifests_view.dart:5:8 • unused_import
+warning • The value of the field '_shipmentStatuses' isn't used • lib/staff/views/manage_manifests_view.dart:32:17 • unused_field
+warning • The value of the local variable 'colorScheme' isn't used • lib/staff/views/manage_manifests_view.dart:532:19 • unused_local_variable
+warning • The value of the local variable 'colorScheme' isn't used • lib/staff/views/manage_manifests_view.dart:680:15 • unused_local_variable
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/manage_persons_view.dart:671:38 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manage_persons_view.dart:1218:64 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/manage_persons_view.dart:1827:66 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/manage_persons_view.dart:1829:60 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manage_persons_view.dart:1836:60 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/manage_persons_view.dart:1844:58 • use_build_context_synchronously
+   info • 'WillPopScope' is deprecated and shouldn't be used. Use PopScope instead. The Android predictive back feature will not work with WillPopScope. This feature was deprecated after v3.12.0-1.0.pre • lib/staff/views/manifest_details_view.dart:147:29 • deprecated_member_use
+   info • Don't invoke 'print' in production code • lib/staff/views/manifest_details_view.dart:189:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/staff/views/manifest_details_view.dart:195:7 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:205:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:1445:57 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:1447:64 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:1456:64 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:1464:62 • use_build_context_synchronously
+   info • The variable name 'MONTHS' isn't a lowerCamelCase identifier • lib/staff/views/manifest_details_view.dart:2447:22 • non_constant_identifier_names
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/qr_scanner_view.dart:1198:20 • use_build_context_synchronously
+warning • The left operand can't be null, so the right operand is never executed • lib/staff/views/staff_shipments_view.dart:196:39 • dead_null_aware_expression
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1490:20 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1492:9 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1506:22 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1508:11 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1701:28 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:23:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:25:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:31:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:37:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:44:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:48:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:51:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:53:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:63:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:146:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:157:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:160:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:163:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:506:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:515:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:518:9 • avoid_print
+   info • Empty catch block • lib/system/utils/pdf_helper.dart:121:19 • empty_catches
+   info • Empty catch block • lib/system/utils/pdf_helper.dart:131:19 • empty_catches

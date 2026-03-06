@@ -1,0 +1,8 @@
+{
+    "host": "3.78.47.142",
+    "port": "3306",
+    "dbname": "lsshaho_testdb",
+    "username": "lsshaho_testdb",
+    "password": "Sabate  12@12",
+    "charset": "utf8mb4"
+}

@@ -1,0 +1,121 @@
+Analyzing LS2_Mobile...                                         
+
+   info • Don't use 'BuildContext's across async gaps • lib/customer/views/notifications_view.dart:33:7 • use_build_context_synchronously
+   info • Use 'const' with the constructor to improve performance • lib/customer/views/shipment_details_view.dart:80:14 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/customer/views/shipment_details_view.dart:124:14 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/customer/views/shipment_details_view.dart:134:14 • prefer_const_constructors
+   info • Statements in an if should be enclosed in a block • lib/staff/views/edit_boxes_view.dart:107:7 • curly_braces_in_flow_control_structures
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/edit_shipment_view.dart:523:31 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/manage_persons_view.dart:671:38 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manage_persons_view.dart:1218:64 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/manage_persons_view.dart:1827:66 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/manage_persons_view.dart:1829:60 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manage_persons_view.dart:1836:60 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/staff/views/manage_persons_view.dart:1844:58 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/staff/views/manifest_details_view.dart:192:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/staff/views/manifest_details_view.dart:198:7 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:208:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:1448:57 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:1450:64 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:1459:64 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/manifest_details_view.dart:1467:62 • use_build_context_synchronously
+   info • The variable name 'MONTHS' isn't a lowerCamelCase identifier • lib/staff/views/manifest_details_view.dart:2450:22 • non_constant_identifier_names
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/qr_scanner_view.dart:1198:20 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1498:20 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1500:9 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1514:22 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1516:11 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/staff/views/staff_shipments_view.dart:1709:28 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:23:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:25:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:31:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:37:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:44:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:48:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:51:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:53:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:63:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:146:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:157:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:160:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:163:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:506:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:515:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/system/utils/manifest_pdf_helper.dart:518:9 • avoid_print
+   info • Empty catch block • lib/system/utils/pdf_helper.dart:121:19 • empty_catches
+   info • Empty catch block • lib/system/utils/pdf_helper.dart:131:19 • empty_catches
+   info • The file name 'PurchaseButton.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/component/PurchaseButton.dart:1:1 • file_names
+   info • The file name 'WACardComponent.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/component/WACardComponent.dart:1:1 • file_names
+   info • The file name 'WACategoriesComponent.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/component/WACategoriesComponent.dart:1:1 • file_names
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/component/WACategoriesComponent.dart:50:61 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/component/WACategoriesComponent.dart:60:59 • deprecated_member_use
+   info • The file name 'WAOperationComponent.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/component/WAOperationComponent.dart:1:1 • file_names
+   info • Unnecessary instance of 'Container' • wallet_flutter/lib/component/WAOperationComponent.dart:35:12 • avoid_unnecessary_containers
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/component/WAOperationComponent.dart:51:33 • deprecated_member_use
+   info • The file name 'WASelectBankComponent.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/component/WASelectBankComponent.dart:1:1 • file_names
+   info • The file name 'WASendViaComponent.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/component/WASendViaComponent.dart:1:1 • file_names
+   info • The file name 'WAStatisticsChartComponent.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/component/WAStatisticsChartComponent.dart:1:1 • file_names
+   info • The file name 'WAStatisticsComponent.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/component/WAStatisticsComponent.dart:1:1 • file_names
+   info • The file name 'WATransactionComponent.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/component/WATransactionComponent.dart:1:1 • file_names
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/component/WATransactionComponent.dart:50:62 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/component/WATransactionComponent.dart:79:62 • deprecated_member_use
+   info • The imported package 'connectivity_plus_web' isn't a dependency of the importing package • wallet_flutter/lib/generated_plugin_registrant.dart:7:8 • depend_on_referenced_packages
+   info • The imported package 'fluttertoast' isn't a dependency of the importing package • wallet_flutter/lib/generated_plugin_registrant.dart:8:8 • depend_on_referenced_packages
+   info • The imported package 'shared_preferences_web' isn't a dependency of the importing package • wallet_flutter/lib/generated_plugin_registrant.dart:9:8 • depend_on_referenced_packages
+   info • The imported package 'flutter_web_plugins' isn't a dependency of the importing package • wallet_flutter/lib/generated_plugin_registrant.dart:11:8 • depend_on_referenced_packages
+   info • The file name 'WalletAppModel.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/model/WalletAppModel.dart:1:1 • file_names
+   info • The file name 'WAAddCreditionalScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAAddCreditionalScreen.dart:1:1 • file_names
+   info • The file name 'WABillPayScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WABillPayScreen.dart:1:1 • file_names
+   info • The file name 'WACreditCardScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WACreditCardScreen.dart:1:1 • file_names
+   info • The file name 'WADashboardScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WADashboardScreen.dart:1:1 • file_names
+   info • The file name 'WAEditProfileScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAEditProfileScreen.dart:1:1 • file_names
+   info • An uninitialized field should have an explicit type annotation • wallet_flutter/lib/screen/WAEditProfileScreen.dart:12:9 • prefer_typing_uninitialized_variables
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WAEditProfileScreen.dart:64:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WAEditProfileScreen.dart:105:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WAEditProfileScreen.dart:233:47 • deprecated_member_use
+   info • The file name 'WAHomeScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAHomeScreen.dart:1:1 • file_names
+   info • Unnecessary instance of 'Container' • wallet_flutter/lib/screen/WAHomeScreen.dart:50:18 • avoid_unnecessary_containers
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WAHomeScreen.dart:66:61 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WAHomeScreen.dart:77:61 • deprecated_member_use
+   info • The file name 'WALoginScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WALoginScreen.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps • wallet_flutter/lib/screen/WALoginScreen.dart:66:21 • use_build_context_synchronously
+   info • Unnecessary instance of 'Container' • wallet_flutter/lib/screen/WALoginScreen.dart:107:29 • avoid_unnecessary_containers
+   info • The file name 'WAMyProfileScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAMyProfileScreen.dart:1:1 • file_names
+   info • The file name 'WAOperatorsScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAOperatorsScreen.dart:1:1 • file_names
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WAOperatorsScreen.dart:51:51 • deprecated_member_use
+   info • The file name 'WAPurchaseMoreScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAPurchaseMoreScreen.dart:1:1 • file_names
+   info • Invalid use of a private type in a public API • wallet_flutter/lib/screen/WAPurchaseMoreScreen.dart:8:3 • library_private_types_in_public_api
+   info • The file name 'WAQrScannerScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAQrScannerScreen.dart:1:1 • file_names
+   info • The file name 'WARegisterScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WARegisterScreen.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps • wallet_flutter/lib/screen/WARegisterScreen.dart:75:11 • use_build_context_synchronously
+   info • Unnecessary instance of 'Container' • wallet_flutter/lib/screen/WARegisterScreen.dart:121:27 • avoid_unnecessary_containers
+   info • The file name 'WASendMoneyViaLoopScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WASendMoneyViaLoopScreen.dart:1:1 • file_names
+   info • The file name 'WASplashScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WASplashScreen.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps • wallet_flutter/lib/screen/WASplashScreen.dart:27:40 • use_build_context_synchronously
+   info • The file name 'WAStatisticsScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAStatisticsScreen.dart:1:1 • file_names
+   info • The file name 'WATopUPCardScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WATopUPCardScreen.dart:1:1 • file_names
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WATopUPCardScreen.dart:63:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WATopUPCardScreen.dart:124:59 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WATopUPCardScreen.dart:127:59 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WATopUPCardScreen.dart:141:61 • deprecated_member_use
+   info • The file name 'WATopUpReceiptScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WATopUpReceiptScreen.dart:1:1 • file_names
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WATopUpReceiptScreen.dart:70:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WATopUpReceiptScreen.dart:91:48 • deprecated_member_use
+   info • The file name 'WAVerificationScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAVerificationScreen.dart:1:1 • file_names
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WAVerificationScreen.dart:48:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • wallet_flutter/lib/screen/WAVerificationScreen.dart:96:56 • deprecated_member_use
+   info • The file name 'WAVoucherScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAVoucherScreen.dart:1:1 • file_names
+   info • The file name 'WAWalkThroughScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAWalkThroughScreen.dart:1:1 • file_names
+   info • The file name 'WAWalletScreen.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/screen/WAWalletScreen.dart:1:1 • file_names
+   info • The file name 'WAColors.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/utils/WAColors.dart:1:1 • file_names
+   info • The constant name 'WAPrimaryColor' isn't a lowerCamelCase identifier • wallet_flutter/lib/utils/WAColors.dart:3:7 • constant_identifier_names
+   info • The constant name 'WAAccentColor' isn't a lowerCamelCase identifier • wallet_flutter/lib/utils/WAColors.dart:4:7 • constant_identifier_names
+   info • The file name 'WAConstants.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/utils/WAConstants.dart:1:1 • file_names
+   info • The file name 'WADataGenerator.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/utils/WADataGenerator.dart:1:1 • file_names
+   info • The file name 'WAMultiplePointedEdgeClipper.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/utils/WAMultiplePointedEdgeClipper.dart:1:1 • file_names
+   info • The file name 'WAMySeperator.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/utils/WAMySeperator.dart:1:1 • file_names
+   info • The file name 'WAWidgets.dart' isn't a lower_case_with_underscores identifier • wallet_flutter/lib/utils/WAWidgets.dart:1:1 • file_names
+   info • Invalid use of a private type in a public API • wallet_flutter/lib/utils/widgets/slider.dart:81:3 • library_private_types_in_public_api
+   info • Don't invoke 'print' in production code • wallet_flutter/lib/utils/widgets/slider.dart:171:21 • avoid_print
+   info • Unnecessary instance of 'Container' • wallet_flutter/lib/utils/widgets/slider.dart:196:13 • avoid_unnecessary_containers
+

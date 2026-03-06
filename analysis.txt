@@ -1,0 +1,18 @@
+Analyzing LS2_Mobile...                                         
+
+warning • The value of the local variable 'theme' isn't used • lib/staff/views/manifest_details_view.dart:454:11 • unused_local_variable
+   info • Use 'const' with the constructor to improve performance • lib/staff/views/staff_shipments_view.dart:269:24 • prefer_const_constructors
+  error • Expected to find ';' • lib/staff/views/staff_shipments_view.dart:668:7 • expected_token
+warning • Dead code • lib/staff/views/staff_shipments_view.dart:668:8 • dead_code
+  error • Expected an identifier • lib/staff/views/staff_shipments_view.dart:668:8 • missing_identifier
+  error • Expected to find ';' • lib/staff/views/staff_shipments_view.dart:668:8 • expected_token
+  error • Unexpected text ';' • lib/staff/views/staff_shipments_view.dart:668:8 • unexpected_token
+  error • Expected an identifier • lib/staff/views/staff_shipments_view.dart:669:5 • missing_identifier
+  error • Unexpected text ';' • lib/staff/views/staff_shipments_view.dart:669:5 • unexpected_token
+   info • Unnecessary empty statement • lib/staff/views/staff_shipments_view.dart:669:6 • empty_statements
+   info • The private field _isLoading could be 'final' • lib/staff/views/staff_shipments_view.dart:938:8 • prefer_final_fields
+   info • The imported package 'connectivity_plus_web' isn't a dependency of the importing package • wallet_flutter/lib/generated_plugin_registrant.dart:7:8 • depend_on_referenced_packages
+   info • The imported package 'fluttertoast' isn't a dependency of the importing package • wallet_flutter/lib/generated_plugin_registrant.dart:8:8 • depend_on_referenced_packages
+   info • The imported package 'shared_preferences_web' isn't a dependency of the importing package • wallet_flutter/lib/generated_plugin_registrant.dart:9:8 • depend_on_referenced_packages
+   info • The imported package 'flutter_web_plugins' isn't a dependency of the importing package • wallet_flutter/lib/generated_plugin_registrant.dart:11:8 • depend_on_referenced_packages
+

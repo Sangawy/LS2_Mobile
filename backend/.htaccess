@@ -1,0 +1,25 @@
+# Simple .htaccess for testing - Minimal configuration
+# Use this if the main .htaccess causes 500 errors
+
+# PHP Upload Settings - Increase file upload size limits
+php_value upload_max_filesize 500M
+php_value post_max_size 512M
+php_value memory_limit 1024M
+php_value max_execution_time 600
+php_value max_input_time 600
+
+# Enable URL Rewriting
+RewriteEngine On
+
+# Directory index
+DirectoryIndex index.html index.php
+
+# Basic security - hide .htaccess
+<Files ".htaccess">
+    Require all denied
+</Files>
+
+# Hide sensitive files
+<FilesMatch "\.(json|md|log|txt)$">
+    Require all denied
+</FilesMatch>
